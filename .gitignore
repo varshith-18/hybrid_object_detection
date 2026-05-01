@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+VOC2012_train_val/
+VOC2012_test/
+yolov8n.pt
+voc_val_eval_checkpoint.json
+voc_val_eval_checkpoint_v2.json
+voc_val_eval_results.json
+voc_val_eval_results_v2.json
+hybrid_detection_results.json
+*.png
