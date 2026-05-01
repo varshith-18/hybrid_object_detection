@@ -10,3 +10,8 @@ voc_val_eval_results.json
 voc_val_eval_results_v2.json
 hybrid_detection_results.json
 *.png
+!fp_fn_fair.png
+!inference_time_fair.png
+!map_comparison_extended.png
+!map_comparison_fair.png
+!precision_recall_fair.png
