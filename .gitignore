@@ -15,3 +15,8 @@ hybrid_detection_results.json
 !map_comparison_extended.png
 !map_comparison_fair.png
 !precision_recall_fair.png
+!hybrid_detection_results.json
+!voc_val_eval_checkpoint.json
+!voc_val_eval_checkpoint_v2.json
+!voc_val_eval_results.json
+!voc_val_eval_results_v2.json
